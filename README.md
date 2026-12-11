@@ -16,13 +16,6 @@ A soft, playful, local-first college dashboard built with HTML, CSS and vanilla 
 
 Open `index.html` in a modern browser, or serve this folder with any static web server. All paths are relative.
 
-## Publish with GitHub Pages
-
-1. Create a GitHub repository and upload the contents of this folder (keep the `js/` directory).
-2. In **Settings → Pages**, select **Deploy from a branch**.
-3. Select your branch and `/ (root)`, then save.
-4. Open the published URL. Export a JSON backup before changing devices or clearing browser storage.
-
 ## Timetable import format
 
 One class per line, comma-separated:
